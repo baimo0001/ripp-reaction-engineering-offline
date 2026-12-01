@@ -21,6 +21,27 @@
 
 默认模型名和接口在 [助手.py](助手/助手.py) 中设置。Gemma 4 E4B 默认开启思考，首次请求的上下文在 Apple Silicon 上通常为 6144 token。对有依赖的大题保留完整题干，小问明确独立时可分问求解。模型初次加载和复杂推导的耗时取决于可用内存与题目。断网前可以用 `/预热` 验证本地模型能加载。
 
+## Windows 安装与使用（未经验证）
+
+1. 安装 Python 3.11 或更新版本、Git 和 Ollama，随后打开 Ollama。也可在单独的 PowerShell 窗口运行 `ollama serve` 并保持窗口开启。助手连接默认的本机地址 `127.0.0.1:11434`。[Python 下载](https://www.python.org/downloads/windows/) · [Git 下载](https://git-scm.com/install/windows) · [Ollama 下载](https://ollama.com/download/windows)
+2. 在 PowerShell 联网下载项目和模型，再检查并启动。若系统使用 `python` 启动 Python，可用它替换下面的 `py -3`。
+
+   ```powershell
+   git clone https://github.com/baimo0001/ripp-reaction-engineering-offline.git
+   cd ripp-reaction-engineering-offline
+   ollama pull gemma4:e4b
+   py -3 -X utf8 -B ".\助手\助手.py" --检查
+   py -3 -X utf8 -B ".\助手\助手.py"
+   ```
+
+3. 单行题可直接输入。多行题或表格可保存为 UTF-8 编码的 `题目.txt`，在仓库目录的 PowerShell 运行以下命令。这里用文件读取代替 macOS 的 `/贴`。
+
+   ```powershell
+   py -3 -X utf8 -B ".\助手\助手.py" --问 (Get-Content -Raw -Encoding UTF8 ".\题目.txt")
+   ```
+
+图片题可在助手中输入 `/图模型 "C:/题图/题目.png"`，用 PNG 或 JPEG 和完整路径。若转录需要修正，先输入「取消」，再按上面的文本文件方式提交。使用 `/公式` 后，如果浏览器没有自动打开，可在资源管理器中打开助手打印的 HTML 路径。
+
 ## 使用
 
 | 操作 | 用法 |
