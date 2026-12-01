@@ -1,0 +1,5259 @@
+[
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=0 k=1.45584 c0=0.94902 x=0.54335",
+    "expected": {
+      "t": 0.35419415389053743
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=0 k=1.45584 c0=0.94902 t=0.35419415389054",
+    "expected": {
+      "x": 0.54335
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=0 k=1.45584 c0=0.94902 q=101.60646 x=0.54335",
+    "expected": {
+      "v": 35.98841412951273
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=0 k=1.45584 c0=0.94902 q=101.60646 x=0.54335",
+    "expected": {
+      "v": 35.98841412951273
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=0.5 k=0.87011 c0=0.27785 x=0.04459",
+    "expected": {
+      "t": 0.027320763335388125
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=0.5 k=0.87011 c0=0.27785 t=0.027320763335388",
+    "expected": {
+      "x": 0.04459
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=0.5 k=0.87011 c0=0.27785 q=44.05905 x=0.04459",
+    "expected": {
+      "v": 1.2037268778320322
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=0.5 k=0.87011 c0=0.27785 q=44.05905 x=0.04459",
+    "expected": {
+      "v": 1.2176115255071354
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=1 k=0.59242 c0=2.10232 x=0.96043",
+    "expected": {
+      "t": 5.451679591485144
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=1 k=0.59242 c0=2.10232 t=5.4516795914851",
+    "expected": {
+      "x": 0.96043
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=1 k=0.59242 c0=2.10232 q=52.25266 x=0.96043",
+    "expected": {
+      "v": 284.86476012281213
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=1 k=0.59242 c0=2.10232 q=52.25266 x=0.96043",
+    "expected": {
+      "v": 2140.8111543220475
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=1.3 k=1.47401 c0=0.5752 x=0.03182",
+    "expected": {
+      "t": 0.026023481257480635
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=1.3 k=1.47401 c0=0.5752 t=0.026023481257481",
+    "expected": {
+      "x": 0.03182
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=1.3 k=1.47401 c0=0.5752 q=26.18363 x=0.03182",
+    "expected": {
+      "v": 0.6813892045578077
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=1.3 k=1.47401 c0=0.5752 q=26.18363 x=0.03182",
+    "expected": {
+      "v": 0.6958906452960214
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=2 k=0.90529 c0=4.37165 x=0.83992",
+    "expected": {
+      "t": 1.325768632625816
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=2 k=0.90529 c0=4.37165 t=1.3257686326258",
+    "expected": {
+      "x": 0.83992
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=2 k=0.90529 c0=4.37165 q=49.51437 x=0.83992",
+    "expected": {
+      "v": 65.64459861022873
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=2 k=0.90529 c0=4.37165 q=49.51437 x=0.83992",
+    "expected": {
+      "v": 410.07370446168665
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=3 k=0.99171 c0=1.0816 x=0.19479",
+    "expected": {
+      "t": 0.23373730013212335
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=3 k=0.99171 c0=1.0816 t=0.23373730013212",
+    "expected": {
+      "x": 0.19479
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=3 k=0.99171 c0=1.0816 q=23.8216 x=0.19479",
+    "expected": {
+      "v": 5.567996468827389
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=3 k=0.99171 c0=1.0816 q=23.8216 x=0.19479",
+    "expected": {
+      "v": 7.66111632074063
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=0 k=0.64505 c0=1.93166 x=0.25964",
+    "expected": {
+      "t": 0.7775152350980542
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=0 k=0.64505 c0=1.93166 t=0.77751523509805",
+    "expected": {
+      "x": 0.25964
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=0 k=0.64505 c0=1.93166 q=9.5022 x=0.25964",
+    "expected": {
+      "v": 7.388105266948731
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=0 k=0.64505 c0=1.93166 q=9.5022 x=0.25964",
+    "expected": {
+      "v": 7.388105266948731
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=0.5 k=1.25717 c0=3.08204 x=0.5797",
+    "expected": {
+      "t": 0.9822470184055845
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=0.5 k=1.25717 c0=3.08204 t=0.98224701840558",
+    "expected": {
+      "x": 0.5797
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=0.5 k=1.25717 c0=3.08204 q=8.37596 x=0.5797",
+    "expected": {
+      "v": 8.227261736284438
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=0.5 k=1.25717 c0=3.08204 q=8.37596 x=0.5797",
+    "expected": {
+      "v": 10.458835362822159
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=1 k=0.25171 c0=3.59635 x=0.95433",
+    "expected": {
+      "t": 12.261386721968858
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=1 k=0.25171 c0=3.59635 t=12.261386721969",
+    "expected": {
+      "x": 0.95433
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=1 k=0.25171 c0=3.59635 q=28.76192 x=0.95433",
+    "expected": {
+      "v": 352.6610239863305
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=1 k=0.25171 c0=3.59635 q=28.76192 x=0.95433",
+    "expected": {
+      "v": 2387.728642335604
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=1.3 k=0.35946 c0=0.44924 x=0.81246",
+    "expected": {
+      "t": 7.689334818403952
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=1.3 k=0.35946 c0=0.44924 t=7.689334818404",
+    "expected": {
+      "x": 0.81246
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=1.3 k=0.35946 c0=0.44924 q=26.19535 x=0.81246",
+    "expected": {
+      "v": 201.424816835278
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=1.3 k=0.35946 c0=0.44924 q=26.19535 x=0.81246",
+    "expected": {
+      "v": 663.147311470679
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=2 k=0.50688 c0=0.49517 x=0.24995",
+    "expected": {
+      "t": 1.3277106691628162
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=2 k=0.50688 c0=0.49517 t=1.3277106691628",
+    "expected": {
+      "x": 0.24995
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=2 k=0.50688 c0=0.49517 q=47.34248 x=0.24995",
+    "expected": {
+      "v": 62.85711580062725
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=2 k=0.50688 c0=0.49517 q=47.34248 x=0.24995",
+    "expected": {
+      "v": 83.80390080744917
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=3 k=0.66684 c0=0.4951 x=0.60418",
+    "expected": {
+      "t": 16.46504043449024
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=3 k=0.66684 c0=0.4951 t=16.46504043449",
+    "expected": {
+      "x": 0.60418
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=3 k=0.66684 c0=0.4951 q=91.71532 x=0.60418",
+    "expected": {
+      "v": 1510.0964522622116
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=3 k=0.66684 c0=0.4951 q=91.71532 x=0.60418",
+    "expected": {
+      "v": 5466.477081448357
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=0 k=1.46744 c0=2.51279 x=0.06153",
+    "expected": {
+      "t": 0.10536169703701673
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=0 k=1.46744 c0=2.51279 t=0.10536169703702",
+    "expected": {
+      "x": 0.06153
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=0 k=1.46744 c0=2.51279 q=68.8537 x=0.06153",
+    "expected": {
+      "v": 7.254542679277639
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=0 k=1.46744 c0=2.51279 q=68.8537 x=0.06153",
+    "expected": {
+      "v": 7.254542679277644
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=0.5 k=0.48115 c0=1.78383 x=0.60546",
+    "expected": {
+      "t": 2.064544101876437
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=0.5 k=0.48115 c0=1.78383 t=2.0645441018764",
+    "expected": {
+      "x": 0.60546
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=0.5 k=0.48115 c0=1.78383 q=65.13525 x=0.60546",
+    "expected": {
+      "v": 134.4745962117472
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=0.5 k=0.48115 c0=1.78383 q=65.13525 x=0.60546",
+    "expected": {
+      "v": 174.28189057863864
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=1 k=0.37229 c0=3.58435 x=0.86444",
+    "expected": {
+      "t": 5.367699729359638
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=1 k=0.37229 c0=3.58435 t=5.3676997293596",
+    "expected": {
+      "x": 0.86444
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=1 k=0.37229 c0=3.58435 q=32.77805 x=0.86444",
+    "expected": {
+      "v": 175.94273011393668
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=1 k=0.37229 c0=3.58435 q=32.77805 x=0.86444",
+    "expected": {
+      "v": 561.4421797603486
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=1.3 k=1.03402 c0=4.03962 x=0.77612",
+    "expected": {
+      "t": 1.2017864790208175
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=1.3 k=1.03402 c0=4.03962 t=1.2017864790208",
+    "expected": {
+      "x": 0.77612
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=1.3 k=1.03402 c0=4.03962 q=38.59646 x=0.77612",
+    "expected": {
+      "v": 46.38470376606782
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=1.3 k=1.03402 c0=4.03962 q=38.59646 x=0.77612",
+    "expected": {
+      "v": 133.35993280574985
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=2 k=0.86269 c0=1.13699 x=0.0526",
+    "expected": {
+      "t": 0.0566031961707672
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=2 k=0.86269 c0=1.13699 t=0.056603196170767",
+    "expected": {
+      "x": 0.0526
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=2 k=0.86269 c0=1.13699 q=44.47217 x=0.0526",
+    "expected": {
+      "v": 2.5172669626497077
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=2 k=0.86269 c0=1.13699 q=44.47217 x=0.0526",
+    "expected": {
+      "v": 2.657026559689362
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇正算",
+    "cmd": "间歇 n=3 k=1.0274 c0=2.514 x=0.82973",
+    "expected": {
+      "t": 2.578971180743966
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "间歇反算",
+    "cmd": "间歇 n=3 k=1.0274 c0=2.514 t=2.578971180744",
+    "expected": {
+      "x": 0.82973
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "平推流",
+    "cmd": "平推流 n=3 k=1.0274 c0=2.514 q=45.57631 x=0.82973",
+    "expected": {
+      "v": 117.53999001465303
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "全混釜",
+    "cmd": "全混釜 n=3 k=1.0274 c0=2.514 q=45.57631 x=0.82973",
+    "expected": {
+      "v": 1179.753941925755
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=2 p=7 y=0.9541 x=0.31565",
+    "expected": {
+      "ratio": 0.39040925034029067
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=6 p=5 y=0.89313 x=0.8664",
+    "expected": {
+      "ratio": 0.15338127153230244
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=2 p=3 y=0.7419 x=0.24246",
+    "expected": {
+      "ratio": 0.6950287417376789
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=7 p=4 y=0.49001 x=0.82393",
+    "expected": {
+      "ratio": 0.21290947813849848
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=3 p=6 y=0.80194 x=0.47161",
+    "expected": {
+      "ratio": 0.38339056682340517
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=5 p=7 y=0.06039 x=0.39399",
+    "expected": {
+      "ratio": 0.6002968414300806
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=7 p=4 y=0.81069 x=0.36382",
+    "expected": {
+      "ratio": 0.7282322742152519
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=2 p=4 y=0.05758 x=0.27907",
+    "expected": {
+      "ratio": 0.7095286894921372
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=7 p=7 y=0.78818 x=0.41196",
+    "expected": {
+      "ratio": 0.58804
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=2 p=7 y=0.49597 x=0.10828",
+    "expected": {
+      "ratio": 0.7861695943277522
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=1 p=5 y=0.71891 x=0.16036",
+    "expected": {
+      "ratio": 0.5746481252215376
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "气相计量",
+    "cmd": "气相 a=6 p=4 y=0.71967 x=0.88416",
+    "expected": {
+      "ratio": 0.14702394715085326
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=0.05978239",
+    "expected": {
+      "eta": 0.9997618187925325
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=0.24140167",
+    "expected": {
+      "eta": 0.9961364522441544
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=0.00071486",
+    "expected": {
+      "eta": 0.9999999659316806
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=0.74126247",
+    "expected": {
+      "eta": 0.965185806917614
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=0.06093816",
+    "expected": {
+      "eta": 0.9997525235653811
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=0.20626097",
+    "expected": {
+      "eta": 0.9971752039255555
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=0.00063648",
+    "expected": {
+      "eta": 0.9999999729928819
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=10.11801203",
+    "expected": {
+      "eta": 0.26719666566437095
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=2.76301133",
+    "expected": {
+      "eta": 0.7014862288692706
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=0.0014968",
+    "expected": {
+      "eta": 0.9999998506393494
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=0.00445244",
+    "expected": {
+      "eta": 0.9999986783876985
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "球形颗粒",
+    "cmd": "球形 phi=0.04822076",
+    "expected": {
+      "eta": 0.999845018207586
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=0.7988271 Da=2.3643881",
+    "expected": {
+      "x": 0.7523381366431252
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=0.7988271 Da=2.3643881",
+    "expected": {
+      "x": 0.6436221566239724
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=7.0669496 Da=0.0742996",
+    "expected": {
+      "x": 0.07099431990665894
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=7.0669496 Da=0.0742996",
+    "expected": {
+      "x": 0.07089585739376347
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=0.1618771 Da=4.7387882",
+    "expected": {
+      "x": 0.8423540338128703
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=0.1618771 Da=4.7387882",
+    "expected": {
+      "x": 0.5500579762887152
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=0.3995343 Da=5.7525236",
+    "expected": {
+      "x": 0.8887279513671802
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=0.3995343 Da=5.7525236",
+    "expected": {
+      "x": 0.7353540735503055
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=0.4732874 Da=3.097709",
+    "expected": {
+      "x": 0.7926233231942643
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=0.4732874 Da=3.097709",
+    "expected": {
+      "x": 0.6310496722331669
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=4.5948659 Da=4.075781",
+    "expected": {
+      "x": 0.9355737184300292
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=4.5948659 Da=4.075781",
+    "expected": {
+      "x": 0.9258855769749466
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=0.1237351 Da=5.924443",
+    "expected": {
+      "x": 0.8693209626070272
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=0.1237351 Da=5.924443",
+    "expected": {
+      "x": 0.5491203931385724
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=2.7223818 Da=5.0958363",
+    "expected": {
+      "x": 0.94372263076723
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=2.7223818 Da=5.0958363",
+    "expected": {
+      "x": 0.9260500972085032
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=7.2356684 Da=4.6584702",
+    "expected": {
+      "x": 0.9639444798481355
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=7.2356684 Da=4.6584702",
+    "expected": {
+      "x": 0.9601613002559948
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=0.4520376 Da=0.0919866",
+    "expected": {
+      "x": 0.08471782575261644
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=0.4520376 Da=0.0919866",
+    "expected": {
+      "x": 0.07539803483417196
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=1.8160767 Da=3.2340611",
+    "expected": {
+      "x": 0.856472274752113
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=1.8160767 Da=3.2340611",
+    "expected": {
+      "x": 0.813622212733564
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "闭式扩散",
+    "cmd": "闭式 Pe=2.9322482 Da=0.5308403",
+    "expected": {
+      "x": 0.379414344318196
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "开式扩散",
+    "cmd": "开式 Pe=2.9322482 Da=0.5308403",
+    "expected": {
+      "x": 0.36808025651740084
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "多釜串联",
+    "cmd": "多釜 n=3 Da=1.563716",
+    "expected": {
+      "x": 0.7159414061802445
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "多釜串联",
+    "cmd": "多釜 n=4 Da=5.924044",
+    "expected": {
+      "x": 0.9736072137317549
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "多釜串联",
+    "cmd": "多釜 n=1 Da=1.216394",
+    "expected": {
+      "x": 0.5488166815105979
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "多釜串联",
+    "cmd": "多釜 n=2 Da=3.921779",
+    "expected": {
+      "x": 0.8859341607365194
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "多釜串联",
+    "cmd": "多釜 n=6 Da=4.408412",
+    "expected": {
+      "x": 0.963305527076406
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "多釜串联",
+    "cmd": "多釜 n=10 Da=2.938931",
+    "expected": {
+      "x": 0.9239645656651939
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "多釜串联",
+    "cmd": "多釜 n=7 Da=1.951572",
+    "expected": {
+      "x": 0.8211902829609721
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "多釜串联",
+    "cmd": "多釜 n=7 Da=3.036131",
+    "expected": {
+      "x": 0.9196988009980593
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "多釜串联",
+    "cmd": "多釜 n=6 Da=4.574607",
+    "expected": {
+      "x": 0.9666326216157388
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "脉冲示踪",
+    "cmd": "脉冲 t=2.00266,5.86756,14.56244 c=0,2.02631,0",
+    "expected": {
+      "area": 12.7250039059,
+      "mean": 7.477553333333333,
+      "variance": 6.896846218688888
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "阶跃示踪",
+    "cmd": "阶跃 t=2.00266,14.56244 f=0,1",
+    "expected": {
+      "mean": 8.28255,
+      "variance": 13.145672804033333
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "脉冲示踪",
+    "cmd": "脉冲 t=0.8941,5.68473,10.50571 c=0,0.36554,0",
+    "expected": {
+      "area": 1.7567139597,
+      "mean": 5.694846666666667,
+      "variance": 3.8493064097055543
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "阶跃示踪",
+    "cmd": "阶跃 t=0.8941,10.50571 f=0,1",
+    "expected": {
+      "mean": 5.699905,
+      "variance": 7.698587232675002
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "脉冲示踪",
+    "cmd": "脉冲 t=1.28551,4.48272,11.62107 c=0,3.43491,0",
+    "expected": {
+      "area": 17.750859199799997,
+      "mean": 5.796433333333333,
+      "variance": 4.666722028338889
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "阶跃示踪",
+    "cmd": "阶跃 t=1.28551,11.62107 f=0,1",
+    "expected": {
+      "mean": 6.45329,
+      "variance": 8.901983376133332
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "脉冲示踪",
+    "cmd": "脉冲 t=0.64226,5.34135,17.90903 c=0,0.96669,0",
+    "expected": {
+      "area": 8.34580694565,
+      "mean": 7.964213333333333,
+      "variance": 13.282482601205556
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "阶跃示踪",
+    "cmd": "阶跃 t=0.64226,17.90903 f=0,1",
+    "expected": {
+      "mean": 9.275645,
+      "variance": 24.845112186075003
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "脉冲示踪",
+    "cmd": "脉冲 t=0.20814,4.00772,18.72755 c=0,3.01335,0",
+    "expected": {
+      "area": 27.90273206175,
+      "mean": 7.647803333333333,
+      "variance": 15.946631948705564
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "阶跃示踪",
+    "cmd": "阶跃 t=0.20814,18.72755 f=0,1",
+    "expected": {
+      "mean": 9.467845,
+      "variance": 28.580712229008338
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "脉冲示踪",
+    "cmd": "脉冲 t=0.15922,5.63739,11.2875 c=0,3.48979,0",
+    "expected": {
+      "area": 19.4176801306,
+      "mean": 5.694703333333333,
+      "variance": 5.16035292553889
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "阶跃示踪",
+    "cmd": "阶跃 t=0.15922,11.2875 f=0,1",
+    "expected": {
+      "mean": 5.72336,
+      "variance": 10.319884646533334
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "脉冲示踪",
+    "cmd": "脉冲 t=0.20228,6.54517,8.83934 c=0,0.31648,0",
+    "expected": {
+      "area": 1.3667283743999998,
+      "mean": 5.195596666666667,
+      "variance": 3.3359520829055547
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "阶跃示踪",
+    "cmd": "阶跃 t=0.20228,8.83934 f=0,1",
+    "expected": {
+      "mean": 4.52081,
+      "variance": 6.2165671203
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "床层压降",
+    "cmd": "压降 mu=5.697e-05 rho=1.60016137 d=0.0022749 e=0.62136251 u=0.40103948",
+    "expected": {
+      "gradient": 708.2075606106982
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "床层压降",
+    "cmd": "压降 mu=4.163e-05 rho=3.90418743 d=0.00379822 e=0.45488973 u=0.11028049",
+    "expected": {
+      "gradient": 277.38350232085105
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "床层压降",
+    "cmd": "压降 mu=1.304e-05 rho=1.38389926 d=0.00392675 e=0.45183114 u=0.82344284",
+    "expected": {
+      "gradient": 2825.483868191598
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "床层压降",
+    "cmd": "压降 mu=5.526e-05 rho=2.0924717 d=0.0032611 e=0.56789437 u=0.82396721",
+    "expected": {
+      "gradient": 2453.3530956544278
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "床层压降",
+    "cmd": "压降 mu=4.652e-05 rho=2.43886098 d=0.00098798 e=0.40156054 u=1.22194419",
+    "expected": {
+      "gradient": 107927.84482658791
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "床层压降",
+    "cmd": "压降 mu=7.738e-05 rho=2.10037419 d=0.00125437 e=0.32423358 u=0.37234255",
+    "expected": {
+      "gradient": 44852.63919490419
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "床层压降",
+    "cmd": "压降 mu=6.895e-05 rho=4.55628268 d=0.00661171 e=0.48656985 u=0.89006525",
+    "expected": {
+      "gradient": 4740.072564027225
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "床层压降",
+    "cmd": "压降 mu=7.106e-05 rho=2.90901038 d=0.00100689 e=0.41443556 u=0.98176524",
+    "expected": {
+      "gradient": 89809.37606233418
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "全混釜 n=1 k=0.2 c0=2 x=.8",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "间歇 n=2 k=.5 c0=0 x=.4",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "间歇 n=2 k=.5 c0=2 x=.4 t=7",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "平推流 n=2 k=.5 c0=2 q=1.2 x=1.1",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "气相 a=1 p=2 y=1.1 x=.4",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "气相 a=1 p=0 y=.8",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "闭式 Pe=0 Da=2",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "开式 Pe=2 Da=-2",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "多釜 n=2.4 Da=3",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "脉冲 t=0,2,1 c=0,1,0",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "脉冲 t=0,1,2 c=0,3,1",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "脉冲 t=0,1,2 c=0,0,0",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "阶跃 t=0,1,2 f=0,.75,.73",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "阶跃 t=0,1,2 f=0,.6,.95",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "球形 phi=-.1",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "球形 phi=0.1 R=2",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "压降 mu=0.001 rho=1 d=.004 e=1 u=.2",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "基础数值",
+    "group": "拒绝缺失或不适用条件",
+    "cmd": "球形 phi=3 phi=4",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-3,1 y=0.10012,0.0713,0.0931 x=0.29616744906567",
+    "expected": {
+      "x_max": 0.4747636169929418,
+      "epsilon": -0.2002399999999999,
+      "ratio": 0.748204496895462
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-4,-2,-4,4,2 y=0.04997,0.01901,0.11911,0.08124,0.1385 x=0.13290098122685",
+    "expected": {
+      "x_max": 0.760856513908345,
+      "epsilon": -0.049970000000000084,
+      "ratio": 0.8728959750911328
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-1,-2,-2,-2,5 y=0.06334,0.11166,0.04286,0.01985,0.15891 x=0.023882212102901",
+    "expected": {
+      "x_max": 0.15669403220713618,
+      "epsilon": -0.12668000000000004,
+      "ratio": 0.9790798948689082
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-1,-2,1,1 y=0.07355,0.08904,0.08441,0.12725 x=0.47503664711758",
+    "expected": {
+      "x_max": 0.6053025152957171,
+      "epsilon": -0.07354999999999988,
+      "ratio": 0.5439690581002261
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-5,-4,-2,3 y=0.10482,0.02127,0.01787,0.0957 x=0.073501152698371",
+    "expected": {
+      "x_max": 0.25364911276473956,
+      "epsilon": -0.16771199999999972,
+      "ratio": 0.938062365838323
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-4,-4,-5,-3,1,2 y=0.08197,0.0138,0.03908,0.11814,0.01227,0.09148 x=0.13559119386767",
+    "expected": {
+      "x_max": 0.1683542759546175,
+      "epsilon": -0.26640250000000093,
+      "ratio": 0.8968029733929537
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-4,4 y=0.03152,0.03284,0.12625 x=0.10384968588251",
+    "expected": {
+      "x_max": 0.5209390862944163,
+      "epsilon": -0.031519999999999215,
+      "ratio": 0.8990933542448822
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-1,-5,-1,1,3 y=0.15659,0.0184,0.01602,0.15132,0.10868 x=0.0045837753246428",
+    "expected": {
+      "x_max": 0.02350086212401803,
+      "epsilon": -0.4697699999999903,
+      "ratio": 0.9975642999676939
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-5,-3,-2,-2,4 y=0.15253,0.04869,0.11322,0.06848,0.12863 x=0.30646216462642",
+    "expected": {
+      "x_max": 0.5320264865928013,
+      "epsilon": -0.24404799999999982,
+      "ratio": 0.7496016510297603
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-4,-3,1,1 y=0.08678,0.06078,0.14153,0.09614 x=0.61257237399919",
+    "expected": {
+      "x_max": 0.933855727126066,
+      "epsilon": -0.1084749999999999,
+      "ratio": 0.4150041488165127
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-5,-4,-4,1 y=0.1025,0.14131,0.079,0.09203 x=0.28410666924242",
+    "expected": {
+      "x_max": 0.9634146341463415,
+      "epsilon": -0.24600000000000002,
+      "ratio": 0.7696869359217112
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-5,-2,-2,-5,3,4 y=0.04348,0.09195,0.14542,0.07494,0.09495,0.02689 x=0.3162987530315",
+    "expected": {
+      "x_max": 0.9999999999999999,
+      "epsilon": -0.060872,
+      "ratio": 0.6971234795851315
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-4,-4,5 y=0.01065,0.12987,0.0566 x=0.22649206222862",
+    "expected": {
+      "x_max": 1.0,
+      "epsilon": -0.007987499999999696,
+      "ratio": 0.7749098312906504
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-3,-5,-5,4,1 y=0.05043,0.13252,0.06994,0.15452,0.13104 x=0.12229616063483",
+    "expected": {
+      "x_max": 0.832123735871505,
+      "epsilon": -0.13448000000000004,
+      "ratio": 0.8923802712663339
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-5,-4,-5,-3,4 y=0.15465,0.08783,0.08648,0.02768,0.07647 x=0.23145269594109",
+    "expected": {
+      "x_max": 0.2983080073283759,
+      "epsilon": -0.40208999999999995,
+      "ratio": 0.8474114979280329
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-3,-1,5,1 y=0.12036,0.11104,0.10097,0.08206 x=0.21251433341282",
+    "expected": {
+      "x_max": 1.0,
+      "epsilon": 0.08024000000000037,
+      "ratio": 0.7742824854159688
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-3,-5,2 y=0.09311,0.04814,0.01999,0.08917 x=0.030333625562287",
+    "expected": {
+      "x_max": 0.08587691977231238,
+      "epsilon": -0.37244000000000094,
+      "ratio": 0.9807463122616107
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-4,-4,-4,-2,1,3 y=0.03226,0.1507,0.04342,0.07892,0.11645,0.05878 x=0.88876597586197",
+    "expected": {
+      "x_max": 1.0,
+      "epsilon": -0.08064999999999999,
+      "ratio": 0.11982279971764839
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-5,-3,4 y=0.11841,0.02486,0.11155 x=0.069385356831111",
+    "expected": {
+      "x_max": 0.3499141401345607,
+      "epsilon": -0.09472800000000065,
+      "ratio": 0.9367717969592667
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-3,-1,-2,4,2 y=0.12062,0.07038,0.11105,0.08273,0.15308 x=0.66695358165541",
+    "expected": {
+      "x_max": 1.0,
+      "epsilon": 0.0,
+      "ratio": 0.33304641834458504
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-3,-1,-3,2 y=0.0136,0.03339,0.06115,0.07637,0.10917 x=0.27443891156147",
+    "expected": {
+      "x_max": 1.0,
+      "epsilon": -0.04759999999999972,
+      "ratio": 0.7351647605131401
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-1,4,2 y=0.05905,0.09485,0.1436,0.01742 x=0.58091461132954",
+    "expected": {
+      "x_max": 1.0,
+      "epsilon": 0.08857499999999989,
+      "ratio": 0.39857681336443845
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-1,-1,-1,4 y=0.01669,0.03927,0.06529,0.12455 x=0.50953634325425",
+    "expected": {
+      "x_max": 1.0,
+      "epsilon": 0.016689999999999688,
+      "ratio": 0.48632784616649266
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-5,-5,-3,-2,3,3 y=0.06738,0.12955,0.0226,0.13454,0.08593,0.04489 x=0.30542245158937",
+    "expected": {
+      "x_max": 0.5590185020282973,
+      "epsilon": -0.12128400000000024,
+      "ratio": 0.7212964285945451
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-1,-3,5 y=0.01858,0.02191,0.03232 x=0.2438156891298",
+    "expected": {
+      "x_max": 0.39307499102978105,
+      "epsilon": 0.018580000000000263,
+      "ratio": 0.7527741719781721
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-5,-2,4,2 y=0.03384,0.12493,0.15257,0.10705,0.14338 x=0.55057425071251",
+    "expected": {
+      "x_max": 1.0,
+      "epsilon": -0.05076000000000007,
+      "ratio": 0.4623470306264715
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-1,-4,-2,-2,2 y=0.09297,0.13714,0.01489,0.12436,0.1389 x=0.02939644751342",
+    "expected": {
+      "x_max": 0.080079595568463,
+      "epsilon": -0.6507900000000039,
+      "ratio": 0.9895342471452202
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-4,-1,5,1 y=0.04744,0.09928,0.15085,0.13714 x=0.89177123794785",
+    "expected": {
+      "x_max": 1.0,
+      "epsilon": 0.011859999999999971,
+      "ratio": 0.10709607043574808
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-3,-4,-5,1 y=0.14245,0.13358,0.06825,0.1137 x=0.021848713779395",
+    "expected": {
+      "x_max": 0.28746928746928746,
+      "epsilon": -0.5223166666666684,
+      "ratio": 0.9894427548469418
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-4,-2,-2,-3,5,1 y=0.11968,0.14733,0.11908,0.01538,0.05834,0.07612 x=0.091427729069649",
+    "expected": {
+      "x_max": 0.17134581105169333,
+      "epsilon": -0.14960000000000048,
+      "ratio": 0.9211716778650877
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-3,3 y=0.15585,0.09664,0.02096 x=0.041255296533753",
+    "expected": {
+      "x_max": 0.41338894235910606,
+      "epsilon": -0.15584999999999957,
+      "ratio": 0.9649489760366525
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-1,-1,4,2 y=0.04817,0.15001,0.05163,0.0651,0.11054 x=0.091789483816632",
+    "expected": {
+      "x_max": 1.0,
+      "epsilon": 0.04817000000000047,
+      "ratio": 0.904212540944059
+    },
+    "tol": 8e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-1,4 y=.42,.10",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-1,4 y=.42,.10,0 x=.52",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-1,4 y=.60,.55,0",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=2,-1,-4 y=.42,.10,0",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-1,0 y=.42,.10,0",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "反应计量",
+    "group": "反应计量",
+    "cmd": "计量 nu=-2,-1,4 y=0,.1,0",
+    "expected": null,
+    "tol": 8e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "绝热间歇",
+    "cmd": "绝热间歇 t0=315 cv0=63.911231 cvp=85.068886 du0=2640.949806 kref=0.321001 tref=350 ea=37706.611781 x=0.771318",
+    "expected": {
+      "t": 46.11414549129797,
+      "temperature": 289.6105054855277
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "绝热间歇",
+    "cmd": "绝热间歇 t0=319 cv0=28.695041 cvp=62.836249 du0=-2419.841414 kref=0.405749 tref=350 ea=40893.572205 x=0.665756",
+    "expected": {
+      "t": 4.380380078303102,
+      "temperature": 350.32779024662904
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "绝热间歇",
+    "cmd": "绝热间歇 t0=323 cv0=43.412084 cvp=85.350799 du0=2171.530846 kref=0.247002 tref=350 ea=46126.032298 x=0.554016",
+    "expected": {
+      "t": 24.14052629703603,
+      "temperature": 304.94867905605355
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "绝热间歇",
+    "cmd": "绝热间歇 t0=327 cv0=61.071532 cvp=65.321716 du0=-1731.119098 kref=0.975958 tref=350 ea=39737.637935 x=0.635853",
+    "expected": {
+      "t": 1.7842456013981889,
+      "temperature": 344.25996257595745
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "绝热间歇",
+    "cmd": "绝热间歇 t0=331 cv0=36.437462 cvp=78.120973 du0=2873.710093 kref=0.687057 tref=350 ea=46173.178039 x=0.532979",
+    "expected": {
+      "t": 7.292363077802813,
+      "temperature": 304.887035923597
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "绝热间歇",
+    "cmd": "绝热间歇 t0=335 cv0=41.616658 cvp=96.269993 du0=-2246.023627 kref=0.41535 tref=350 ea=43682.790961 x=0.784438",
+    "expected": {
+      "t": 3.796826282211644,
+      "temperature": 355.85324985899086
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "绝热间歇",
+    "cmd": "绝热间歇 t0=339 cv0=45.94498 cvp=81.948465 du0=1593.326225 kref=0.929955 tref=350 ea=34492.303304 x=0.612988",
+    "expected": {
+      "t": 2.136127769263662,
+      "temperature": 324.64001484986625
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "绝热间歇",
+    "cmd": "绝热间歇 t0=343 cv0=26.827726 cvp=56.16741 du0=-2612.752475 kref=0.570564 tref=350 ea=36993.369444 x=0.644082",
+    "expected": {
+      "t": 1.0581610743672527,
+      "temperature": 379.8033012288309
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "课堂原题 T05-06",
+    "cmd": "绝热间歇 t0=348 cv0=117.6855373818468 cvp=193.3710747636935 du0=-5815 kref=0.07976200154631259 tref=355 ea=74924.15292992454 lo=345 hi=365 x=.9",
+    "expected": {
+      "t": 13.011018317019046,
+      "temperature": 376.1670021004801
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "课堂原题 T05-06",
+    "cmd": "绝热间歇 t0=348 cv0=117.6855373818468 cvp=193.3710747636935 dh0=-5815 dnu=1 kref=0.07976200154631259 tref=355 ea=74924.15292992454 lo=345 hi=365 x=.9",
+    "expected": {
+      "t": 8.001606978196278,
+      "temperature": 390.18236463502865
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "换热平推",
+    "cmd": "非等温平推 t0=313.247135 tc=302.28924 theta=0 h=0 tau=4.084131 kref=0.205234 tref=335 ea=0",
+    "expected": {
+      "x": 0.5675127970721142,
+      "temperature": 313.247135
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "换热平推",
+    "cmd": "非等温平推 t0=311.58066 tc=355.643457 theta=-14.149687 h=0 tau=1.750174 kref=0.225091 tref=335 ea=34816.658346",
+    "expected": {
+      "x": 0.13707703362956872,
+      "temperature": 309.64106287925165
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "换热平推",
+    "cmd": "非等温平推 t0=346.98057 tc=288.512616 theta=36.18265 h=0.321084 tau=2.756426 kref=0.103766 tref=335 ea=33314.612727",
+    "expected": {
+      "x": 0.22731112534230144,
+      "temperature": 317.5902985626845
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "换热平推",
+    "cmd": "非等温平推 t0=320.430949 tc=296.382303 theta=75.870874 h=0.375082 tau=1.99109 kref=0.220777 tref=335 ea=37987.513992",
+    "expected": {
+      "x": 0.20518321426692643,
+      "temperature": 318.5322649703204
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "换热平推",
+    "cmd": "非等温平推 t0=350.530124 tc=318.381504 theta=39.487787 h=0.216273 tau=4.513256 kref=0.088272 tref=335 ea=28197.343565",
+    "expected": {
+      "x": 0.4219216785796547,
+      "temperature": 340.43193541212224
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "换热平推",
+    "cmd": "非等温平推 t0=338.615746 tc=332.268043 theta=2.647384 h=0.183492 tau=2.477702 kref=0.208476 tref=335 ea=26859.980452",
+    "expected": {
+      "x": 0.4294898714553189,
+      "temperature": 337.18988695235646
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "换热平推",
+    "cmd": "非等温平推 t0=338.944658 tc=310.401461 theta=80.618852 h=0.4764 tau=2.475864 kref=0.249291 tref=335 ea=36991.562782",
+    "expected": {
+      "x": 0.6109459487869462,
+      "temperature": 346.2544659706821
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "换热平推",
+    "cmd": "非等温平推 t0=317.344696 tc=332.098112 theta=32.674128 h=0.543025 tau=3.41416 kref=0.229369 tref=335 ea=34111.161624",
+    "expected": {
+      "x": 0.4851050721622964,
+      "temperature": 336.9898774130406
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "换热平推",
+    "cmd": "非等温平推 t0=334.372282 tc=337.742419 theta=7.895977 h=0.169267 tau=3.136732 kref=0.128832 tref=335 ea=20031.47083",
+    "expected": {
+      "x": 0.3401549076400898,
+      "temperature": 337.8131908961583
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "稳态全混单根",
+    "cmd": "非等温全混 t0=320 tc=294 theta=28 beta=0.25 tau=3.1 kref=0.0482017055988135 tref=317.712 ea=25500",
+    "expected": {
+      "roots": 1,
+      "x_1": 0.13,
+      "temp_1": 317.712
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "稳态全混单根",
+    "cmd": "非等温全混 t0=323 tc=306 theta=-29 beta=0.45 tau=3.6 kref=0.09759759759759759 tref=312.5241379310345 ea=26500",
+    "expected": {
+      "roots": 1,
+      "x_1": 0.26,
+      "temp_1": 312.5241379310345
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "稳态全混单根",
+    "cmd": "非等温全混 t0=326 tc=318 theta=30 beta=0.65 tau=4.1 kref=0.15593762495002 tref=329.9393939393939 ea=27500",
+    "expected": {
+      "roots": 1,
+      "x_1": 0.39,
+      "temp_1": 329.93939393939394
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "稳态全混单根",
+    "cmd": "非等温全混 t0=329 tc=330 theta=-31 beta=0.85 tau=4.6 kref=0.2355072463768116 tref=320.7459459459459 ea=28500",
+    "expected": {
+      "roots": 1,
+      "x_1": 0.52,
+      "temp_1": 320.74594594594595
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "稳态全混单根",
+    "cmd": "非等温全混 t0=332 tc=342 theta=32 beta=1.05 tau=5.1 kref=0.3641456582633054 tref=347.2682926829269 ea=29500",
+    "expected": {
+      "roots": 1,
+      "x_1": 0.65,
+      "temp_1": 347.2682926829269
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "稳态全混单根",
+    "cmd": "非等温全混 t0=335 tc=354 theta=-33 beta=1.25 tau=5.6 kref=0.6331168831168833 tref=334.1155555555555 ea=30500",
+    "expected": {
+      "roots": 1,
+      "x_1": 0.78,
+      "temp_1": 334.11555555555555
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "稳态全混多根",
+    "cmd": "非等温全混 t0=300 tc=300 theta=200 beta=0 tau=1 kref=.006 tref=300 ea=99773.5514178",
+    "expected": {
+      "roots": 3,
+      "x_1": 0.007213543487454186,
+      "temp_1": 301.44270869749084,
+      "x_2": 0.131805164749549,
+      "temp_2": 326.3610329499098,
+      "x_3": 0.9999812411114639,
+      "temp_3": 499.9962482222928
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "稳态候选核对",
+    "cmd": "热态核对 t0=320 tc=300 theta=80 beta=.5 tau=2 k=.2 x=.4",
+    "expected": {
+      "temperature": 334.6666666666667,
+      "mass_residual": 0.16,
+      "steady": 0
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "表内插值解析积分",
+    "cmd": "速率表 axis=c s=0.12,0.48,0.7,1.1,1.8 r=0.4321012,0.7581748,0.957442,1.319746,1.953778 start=1.388559 end=0.309305 method=r",
+    "expected": {
+      "tau": 1.0632260343500886,
+      "rate_start": 1.58111119984,
+      "rate_end": 0.6035660968
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "表内插值解析积分",
+    "cmd": "速率表 axis=c s=0.12,0.48,0.7,1.1,1.8 r=0.4851316,0.5935564,0.659816,0.780288,0.991114 start=1.6337 end=0.373584 method=r",
+    "expected": {
+      "tau": 1.7144237147628176,
+      "rate_start": 0.9410277659999999,
+      "rate_end": 0.56150602912
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "表内插值解析积分",
+    "cmd": "速率表 axis=c s=0.12,0.48,0.7,1.1,1.8 r=0.8140928,1.1690312,1.385938,1.780314,2.470472 start=1.204918 end=0.373441 method=r",
+    "expected": {
+      "tau": 0.5794069816793161,
+      "rate_start": 1.88375685292,
+      "rate_end": 1.06397041954
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "表内插值解析积分",
+    "cmd": "速率表 axis=c s=0.12,0.48,0.7,1.1,1.8 r=0.9226272,1.1748288,1.328952,1.609176,2.099568 start=1.402122 end=0.203731 method=r",
+    "expected": {
+      "tau": 0.8824144991309559,
+      "rate_start": 1.82083058832,
+      "rate_end": 0.98128578936
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "表内插值解析积分",
+    "cmd": "速率表 axis=c s=0.12,0.48,0.7,1.1,1.8 r=0.495652,1.029658,1.355995,1.949335,2.98768 start=1.430021 end=0.287878 method=r",
+    "expected": {
+      "tau": 0.7997737963201094,
+      "rate_start": 2.43887165035,
+      "rate_end": 0.7446738313000001
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "表内插值解析积分",
+    "cmd": "速率表 axis=c s=0.12,0.48,0.7,1.1,1.8 r=0.847156,1.305814,1.586105,2.095725,2.98756 start=1.633672 end=0.313302 method=r",
+    "expected": {
+      "tau": 0.7311825554477733,
+      "rate_start": 2.7756498115999997,
+      "rate_end": 1.0934324131
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "表内插值解析积分",
+    "cmd": "速率表 axis=c s=0.12,0.48,0.7,1.1,1.8 r=0.3482252,0.3960008,0.425197,0.478281,0.571178 start=1.36178 end=0.195152 method=r",
+    "expected": {
+      "tau": 2.7068852641349004,
+      "rate_start": 0.5130218237999999,
+      "rate_end": 0.35819862191999996
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "表内插值解析积分",
+    "cmd": "速率表 axis=c s=0.12,0.48,0.7,1.1,1.8 r=0.723882,0.776388,0.808475,0.866815,0.96891 start=1.609009 end=0.292137 method=r",
+    "expected": {
+      "tau": 1.5651510436881413,
+      "rate_start": 0.9410539626500001,
+      "rate_end": 0.74898818145
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "表内插值解析积分",
+    "cmd": "速率表 axis=c s=0.12,0.48,0.7,1.1,1.8 r=0.7511552,1.2179708,1.503247,2.021931,2.929628 start=1.299689 end=0.434043 method=r",
+    "expected": {
+      "tau": 0.5225040021359871,
+      "rate_start": 2.2808697231900004,
+      "rate_end": 1.15837789853
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "插值口径同端点",
+    "cmd": "速率表 axis=x s=0,1 r=1,4 start=0 end=1 method=r",
+    "expected": {
+      "integral": 0.46209812037329684
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "插值口径同端点",
+    "cmd": "速率表 axis=x s=0,1 r=1,4 start=0 end=1 method=inv",
+    "expected": {
+      "integral": 0.625
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "插值口径同端点",
+    "cmd": "速率表 axis=x s=0,1 r=1,4 start=0 end=1 method=trap",
+    "expected": {
+      "integral": 0.625
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "插值口径截点差异",
+    "cmd": "速率表 axis=x s=0,1 r=1,4 start=.25 end=.75 method=inv",
+    "expected": {
+      "integral": 0.3125
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "插值口径截点差异",
+    "cmd": "速率表 axis=x s=0,1 r=1,4 start=.25 end=.75 method=trap",
+    "expected": {
+      "integral": 0.21978021978021978
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "插值口径截点差异",
+    "cmd": "速率表 axis=x s=0,1 r=1,4 start=.25 end=.75 method=r",
+    "expected": {
+      "integral": 0.2063464028020745
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "固定床速率基准",
+    "cmd": "速率表 axis=x s=.8,.5,.0 r=2,4,8 start=.2 end=.7 method=inv basis=质量 fa=8",
+    "expected": {
+      "w": 1.0433333333333334
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "课堂原题 T03-03",
+    "cmd": "速率表 axis=c s=0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,1.0,1.3,2.0 r=0.1,0.3,0.5,0.6,0.5,0.25,0.1,0.06,0.05,0.045,0.042 start=1.3 end=.3 method=trap",
+    "expected": {
+      "tau": 12.7
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "课堂原题 T03-03",
+    "cmd": "速率表 axis=c s=0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,1.0,1.3,2.0 r=0.1,0.3,0.5,0.6,0.5,0.25,0.1,0.06,0.05,0.045,0.042 start=1.5 end=.3 method=trap q=11.1111111111111",
+    "expected": {
+      "tau": 17.187594390507012,
+      "v": 190.97327100563348,
+      "rate_start": 0.04414285714285714
+    },
+    "tol": 7e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "读图校准",
+    "cmd": "读图 curve=指定曲线 kind=remaining scale=linear p1=220 p2=480 v1=0.03 v2=0.96 p=241 dp=3",
+    "expected": {
+      "value": 0.10511538461538461,
+      "x": 0.8948846153846154,
+      "lower": 0.09438461538461539,
+      "upper": 0.11584615384615383
+    },
+    "tol": 0.0006,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "读图校准",
+    "cmd": "读图 curve=指定曲线 kind=remaining scale=log p1=480 p2=220 v1=0.00030589820113283 v2=0.0229391289674725 p=270 dp=3",
+    "expected": {
+      "value": 0.01,
+      "x": 0.99,
+      "lower": 0.009514049017269233,
+      "upper": 0.010510771998177331
+    },
+    "tol": 0.0006,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "读图校准",
+    "cmd": "读图 curve=指定曲线 kind=remaining scale=linear p1=220 p2=480 v1=0.03 v2=0.96 p=299 dp=3",
+    "expected": {
+      "value": 0.31257692307692314,
+      "x": 0.6874230769230769,
+      "lower": 0.3018461538461538,
+      "upper": 0.3233076923076923
+    },
+    "tol": 0.0006,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "读图校准",
+    "cmd": "读图 curve=指定曲线 kind=remaining scale=log p1=480 p2=220 v1=0.00112201845430196 v2=0.0473151258961481 p=328 dp=3",
+    "expected": {
+      "value": 0.01,
+      "x": 0.99,
+      "lower": 0.009577452351172416,
+      "upper": 0.010441190029805644
+    },
+    "tol": 0.0006,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "读图校准",
+    "cmd": "读图 curve=指定曲线 kind=remaining scale=linear p1=220 p2=480 v1=0.03 v2=0.96 p=357 dp=3",
+    "expected": {
+      "value": 0.5200384615384614,
+      "x": 0.47996153846153855,
+      "lower": 0.5093076923076922,
+      "upper": 0.5307692307692308
+    },
+    "tol": 0.0006,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "读图校准",
+    "cmd": "读图 curve=指定曲线 kind=remaining scale=log p1=480 p2=220 v1=0.00318335164728136 v2=0.0754891639223774 p=386 dp=3",
+    "expected": {
+      "value": 0.01,
+      "x": 0.99,
+      "lower": 0.009641278216296812,
+      "upper": 0.010372068698418883
+    },
+    "tol": 0.0006,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "读图校准",
+    "cmd": "读图 curve=指定曲线 kind=remaining scale=linear p1=220 p2=480 v1=0.03 v2=0.96 p=415 dp=3",
+    "expected": {
+      "value": 0.7274999999999999,
+      "x": 0.2725000000000001,
+      "lower": 0.7167692307692307,
+      "upper": 0.7382307692307692
+    },
+    "tol": 0.0006,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "绝热间歇 t0=330 cv0=30 kref=.3 tref=330 ea=25000 du0=-3000 x=.8",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "绝热间歇 t0=330 cv0=30 cvp=60 kref=.3 tref=330 ea=25000 dh0=-3000 x=.8",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "绝热间歇 t0=330 cv0=30 cvp=60 kref=.3 tref=330 ea=25000 dh0=-3000 du0=-3500 dnu=1 x=.8",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "绝热间歇 t0=330 cv0=30 cvp=60 kref=.3 tref=330 ea=25000 du0=40000 x=.8",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "非等温平推 t0=330 tc=300 theta=50 h=-.1 tau=3 kref=.3 tref=330 ea=25000",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "非等温平推 t0=330 tc=300 theta=50 h=.1 tau=3 kref=.3 tref=0 ea=25000",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "非等温全混 t0=330 tc=300 theta=-900 beta=1 tau=3 kref=.3 tref=330 ea=25000",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "速率表 axis=c s=.2,.6,1 r=.04,.12,.2 start=1.01 end=.4 method=trap",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "速率表 axis=c s=.2,.6,.55,1 r=.04,.12,.1,.2 start=.9 end=.4 method=trap",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "速率表 axis=c s=.2,.6,1 r=.04,0,.2 start=.9 end=.4 method=r",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "速率表 axis=c s=.2,.6,1 r=.04,.12,.2 start=.3 end=.8 method=inv",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "速率表 axis=x s=0,.4,.6 r=.2,.1,.04 start=0 end=.5 fa=2 method=r",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "读图 kind=remaining scale=log p1=400 p2=250 v1=.01 v2=.10 p=340 dp=2",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "读图 curve=甲 kind=remaining scale=log p1=400 p2=250 v1=0 v2=.10 p=340 dp=2",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "读图 curve=甲 kind=remaining scale=log p1=400 p2=250 v1=.01 v2=.10 p=410 dp=2",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立和速率表",
+    "group": "缺数据或超出条件",
+    "cmd": "读图 curve=甲 kind=remaining scale=linear p1=0 p2=100 v1=0 v2=1 p=0 dp=3",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "内能换基准 a=2 dnu=-4 t0=372.2939 dh0=-27832.57563",
+    "expected": {
+      "du": -7725.440385967038
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "内能换基准 a=3 dnu=-2 t0=414.6565 dh0=-27080.46041",
+    "expected": {
+      "du": -6728.38949091716
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "内能换基准 a=4 dnu=0 t0=297.1908 dh0=-35782.28717",
+    "expected": {
+      "du": -8945.5717925
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "内能换基准 a=5 dnu=0 t0=330.6719 dh0=-12511.19624",
+    "expected": {
+      "du": -2502.239248
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "内能换基准 a=5 dnu=-2 t0=395.2031 dh0=-40229.48285",
+    "expected": {
+      "du": -6731.536009388689
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "内能换基准 a=1 dnu=3 t0=309.6915 dh0=17821.00074",
+    "expected": {
+      "du": 10096.24554027059
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "内能换基准 a=1 dnu=3 t0=306.127 dh0=2162.16786",
+    "expected": {
+      "du": -5473.676633722185
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "内能换基准 a=5 dnu=-1 t0=401.1677 dh0=-24251.58556",
+    "expected": {
+      "du": -4183.218342947896
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "速率零点 x1=0.1 r1=0.02 x2=0.6 r2=-0.18 x=0.13",
+    "expected": {
+      "x_zero": 0.15000000000000002,
+      "attainable_in_segment": true
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "速率零点 x1=0.14 r1=0.054 x2=0.64 r2=-0.246 x=0.255",
+    "expected": {
+      "x_zero": 0.23,
+      "attainable_in_segment": false
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "速率零点 x1=0.18 r1=0.104 x2=0.68 r2=-0.296 x=0.29",
+    "expected": {
+      "x_zero": 0.31,
+      "attainable_in_segment": true
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "速率零点 x1=0.22 r1=0.17 x2=0.72 r2=-0.33 x=0.415",
+    "expected": {
+      "x_zero": 0.39,
+      "attainable_in_segment": false
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "速率零点 x1=0.26 r1=0.252 x2=0.76 r2=-0.348 x=0.45",
+    "expected": {
+      "x_zero": 0.47000000000000003,
+      "attainable_in_segment": true
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "速率零点 x1=0.3 r1=0.35 x2=0.8 r2=-0.35 x=0.575",
+    "expected": {
+      "x_zero": 0.55,
+      "attainable_in_segment": false
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "速率零点 x1=0.34 r1=0.464 x2=0.84 r2=-0.336 x=0.61",
+    "expected": {
+      "x_zero": 0.6299999999999999,
+      "attainable_in_segment": true
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "速率零点 x1=0.38 r1=0.594 x2=0.88 r2=-0.306 x=0.735",
+    "expected": {
+      "x_zero": 0.71,
+      "attainable_in_segment": false
+    },
+    "tol": 1e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "内能换基准 a=0 dnu=1 t0=330 dh0=5000",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "速率零点 x1=.4 r1=.1 x2=.8 r2=.02 x=.7",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "联立追加",
+    "group": "联立追加",
+    "cmd": "速率零点 x1=.4 r1=.1 x2=.8 r2=-.02 x=.9",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相平推 nu=-1,3 y=0.297026,0.009105 x=0.49779477 q=16.141646 c0=1.450048 n=0 k=0.475214 basis=消耗",
+    "expected": {
+      "x": 0.49779477,
+      "q_ratio": 1.2957159787080401,
+      "ca": 0.5620226201710892,
+      "r_out": 0.475214,
+      "tau": 1.5189500112558971,
+      "v": 24.51835337338871
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相全混 nu=-1,3 y=0.297026,0.009105 x=0.49779477 q=16.141646 c0=1.450048 n=0 k=0.475214 basis=消耗",
+    "expected": {
+      "x": 0.49779477,
+      "q_ratio": 1.2957159787080401,
+      "ca": 0.5620226201710892,
+      "r_out": 0.475214,
+      "tau": 1.5189500112558971,
+      "v": 24.51835337338871
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相平推 nu=-2,1 y=0.642675,0.137297 x=0.56485737 q=23.026933 c0=0.386261 n=1 k=0.220088 basis=进度",
+    "expected": {
+      "x": 0.56485737,
+      "q_ratio": 0.818490144867625,
+      "ca": 0.20535204786566308,
+      "r_out": 0.09039104302131612,
+      "tau": 1.6952589634853068,
+      "v": 39.03661456982561
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相全混 nu=-2,1 y=0.642675,0.137297 x=0.56485737 q=23.026933 c0=0.386261 n=1 k=0.220088 basis=进度",
+    "expected": {
+      "x": 0.56485737,
+      "q_ratio": 0.818490144867625,
+      "ca": 0.20535204786566308,
+      "r_out": 0.09039104302131612,
+      "tau": 2.413760980079829,
+      "v": 55.58151236631256
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相平推 nu=-2,-1,4 y=0.294734,0.079571,0 x=0.2769264318538072 q=23.349371 c0=1.000541 n=2 k=0.630746 basis=消耗",
+    "expected": {
+      "x": 0.27692643185380716,
+      "q_ratio": 1.040809817483,
+      "ca": 0.6950979312398509,
+      "r_out": 0.30475195263474425,
+      "tau": 0.6346921820009384,
+      "v": 14.819663228339433
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相全混 nu=-2,-1,4 y=0.294734,0.079571,0 x=0.2769264318538072 q=23.349371 c0=1.000541 n=2 k=0.630746 basis=消耗",
+    "expected": {
+      "x": 0.27692643185380716,
+      "q_ratio": 1.040809817483,
+      "ca": 0.6950979312398509,
+      "r_out": 0.30475195263474425,
+      "tau": 0.9091861320590963,
+      "v": 21.228924305502833
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相平推 nu=-1,1 y=0.6016010000000001,0.099733 x=0.66307032 q=3.717251 c0=0.397144 n=0.7 k=0.486835 basis=进度",
+    "expected": {
+      "x": 0.66307032,
+      "q_ratio": 1.0,
+      "ca": 0.13380960083392002,
+      "r_out": 0.11910305080369282,
+      "tau": 1.4452421716288086,
+      "v": 5.37232790772936
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相全混 nu=-1,1 y=0.6016010000000001,0.099733 x=0.66307032 q=3.717251 c0=0.397144 n=0.7 k=0.486835 basis=进度",
+    "expected": {
+      "x": 0.66307032,
+      "q_ratio": 1.0,
+      "ca": 0.13380960083392002,
+      "r_out": 0.11910305080369282,
+      "tau": 2.2109794618116974,
+      "v": 8.218765615398993
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相平推 nu=-1,3 y=0.31781,0.004535 x=0.2687553 q=23.483159 c0=1.084051 n=1.3 k=0.491365 basis=消耗",
+    "expected": {
+      "x": 0.2687553,
+      "q_ratio": 1.170826243786,
+      "ca": 0.6770488383625507,
+      "r_out": 0.29594446024298776,
+      "tau": 0.7305182457934603,
+      "v": 17.154876118368907
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相全混 nu=-1,3 y=0.31781,0.004535 x=0.2687553 q=23.483159 c0=1.084051 n=1.3 k=0.491365 basis=消耗",
+    "expected": {
+      "x": 0.2687553,
+      "q_ratio": 1.170826243786,
+      "ca": 0.6770488383625507,
+      "r_out": 0.29594446024298776,
+      "tau": 0.9844565141752919,
+      "v": 23.118148850964133
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相平推 nu=-2,1 y=0.338502,0.078456 x=0.51326748 q=10.850366 c0=1.451773 n=0 k=0.403634 basis=进度",
+    "expected": {
+      "x": 0.51326748,
+      "q_ratio": 0.9131289657425199,
+      "ca": 0.7738503073148718,
+      "r_out": 0.807268,
+      "tau": 0.9230489369602661,
+      "v": 10.015418801929814
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相全混 nu=-2,1 y=0.338502,0.078456 x=0.51326748 q=10.850366 c0=1.451773 n=0 k=0.403634 basis=进度",
+    "expected": {
+      "x": 0.51326748,
+      "q_ratio": 0.9131289657425199,
+      "ca": 0.7738503073148718,
+      "r_out": 0.807268,
+      "tau": 0.923048936960266,
+      "v": 10.015418801929814
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相平推 nu=-2,-1,4 y=0.313454,0.174681,0 x=0.6132357000000001 q=10.924885 c0=0.461434 n=1 k=0.516495 basis=消耗",
+    "expected": {
+      "x": 0.6132357,
+      "q_ratio": 1.0961105915539,
+      "ca": 0.16281769319754275,
+      "r_out": 0.08409452444806485,
+      "tau": 1.9413749239013613,
+      "v": 21.209297785506124
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相全混 nu=-2,-1,4 y=0.313454,0.174681,0 x=0.6132357000000001 q=10.924885 c0=0.461434 n=1 k=0.516495 basis=消耗",
+    "expected": {
+      "x": 0.6132357,
+      "q_ratio": 1.0961105915539,
+      "ca": 0.16281769319754275,
+      "r_out": 0.08409452444806485,
+      "tau": 3.364877842534866,
+      "v": 36.76090346874152
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相平推 nu=-1,1 y=0.447921,0.118183 x=0.74357514 q=34.392242 c0=1.14368 n=2 k=0.434323 basis=进度",
+    "expected": {
+      "x": 0.74357514,
+      "q_ratio": 1.0,
+      "ca": 0.2932679838848001,
+      "r_out": 0.037354431875035336,
+      "tau": 5.83777536502693,
+      "v": 200.77418309564453
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相全混 nu=-1,1 y=0.447921,0.118183 x=0.74357514 q=34.392242 c0=1.14368 n=2 k=0.434323 basis=进度",
+    "expected": {
+      "x": 0.74357514,
+      "q_ratio": 1.0,
+      "ca": 0.2932679838848001,
+      "r_out": 0.037354431875035336,
+      "tau": 22.766027307285757,
+      "v": 782.9747205307802
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相平推 nu=-1,3 y=0.614446,0.051231 x=0.73253862 q=6.347194 c0=0.578043 n=0.7 k=0.606872 basis=消耗",
+    "expected": {
+      "x": 0.73253862,
+      "q_ratio": 1.90021084980904,
+      "ca": 0.08136159126492556,
+      "r_out": 0.10480709995945896,
+      "tau": 2.0320487750151854,
+      "v": 12.897807792483736
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相全混 nu=-1,3 y=0.614446,0.051231 x=0.73253862 q=6.347194 c0=0.578043 n=0.7 k=0.606872 basis=消耗",
+    "expected": {
+      "x": 0.73253862,
+      "q_ratio": 1.90021084980904,
+      "ca": 0.08136159126492556,
+      "r_out": 0.10480709995945896,
+      "tau": 4.040173057783803,
+      "v": 25.643762191327006
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相平推 nu=-2,1 y=0.296127,0.022945 x=0.34961256 q=4.493685 c0=1.314629 n=1.3 k=0.163543 basis=进度",
+    "expected": {
+      "x": 0.34961256,
+      "q_ratio": 0.94823514072244,
+      "ca": 0.9016942666861514,
+      "r_out": 0.28591639313190814,
+      "tau": 1.2459463117072793,
+      "v": 5.598890251724326
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相膨胀或收缩设计",
+    "cmd": "气相全混 nu=-2,1 y=0.296127,0.022945 x=0.34961256 q=4.493685 c0=1.314629 n=1.3 k=0.163543 basis=进度",
+    "expected": {
+      "x": 0.34961256,
+      "q_ratio": 0.94823514072244,
+      "ca": 0.9016942666861514,
+      "r_out": 0.28591639313190814,
+      "tau": 1.6075007281173892,
+      "v": 7.22360190943019
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相平推 nu=-2,1 y=0.349329,0.012396 x=0.27177 pt=130.265403 fa=103.927629 kf=0.012022 kr=9.5e-05 basis=消耗 d=0.143313",
+    "expected": {
+      "v": 1.4776277394238104,
+      "length": 0.09160179405816224,
+      "pa": 34.78988394097548,
+      "r_out": 14.549881932267736,
+      "q_ratio": 0.952531428835
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相全混 nu=-2,1 y=0.349329,0.012396 x=0.27177 pt=130.265403 fa=103.927629 kf=0.012022 kr=9.5e-05 basis=消耗",
+    "expected": {
+      "v": 1.9412124349058442,
+      "pa": 34.78988394097548,
+      "r_out": 14.549881932267736,
+      "q_ratio": 0.952531428835
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相平推 nu=-1,2 y=0.412755,0.008299000000000001 x=0.268812 pt=107.33362 fa=52.920016 kf=0.013019 kr=5.4e-05 basis=进度 d=0.301964",
+    "expected": {
+      "v": 31.20719544957543,
+      "length": 0.4357671821798793,
+      "pa": 29.15823922217813,
+      "r_out": 0.3528990917026827,
+      "q_ratio": 1.11095349706
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相全混 nu=-1,2 y=0.412755,0.008299000000000001 x=0.268812 pt=107.33362 fa=52.920016 kf=0.013019 kr=5.4e-05 basis=进度",
+    "expected": {
+      "v": 40.310490096066914,
+      "pa": 29.15823922217813,
+      "r_out": 0.3528990917026827,
+      "q_ratio": 1.11095349706
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相平推 nu=-1,-1,1 y=0.332814,0.18315,0.011779 x=0.376079 pt=90.859224 fa=136.248893 kf=0.010001 kr=0.000112 basis=消耗 d=0.096314",
+    "expected": {
+      "v": 19.097825385339277,
+      "length": 2.6212907631023246,
+      "pa": 21.56620575065708,
+      "r_out": 1.2973204850308278,
+      "q_ratio": 0.874835643694
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相全混 nu=-1,-1,1 y=0.332814,0.18315,0.011779 x=0.376079 pt=90.859224 fa=136.248893 kf=0.010001 kr=0.000112 basis=消耗",
+    "expected": {
+      "v": 39.49706184538464,
+      "pa": 21.56620575065708,
+      "r_out": 1.2973204850308278,
+      "q_ratio": 0.874835643694
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相平推 nu=-1,1 y=0.306247,0.008714 x=0.345783 pt=82.866409 fa=115.539539 kf=0.00254 kr=0.000118 basis=进度 d=0.388989",
+    "expected": {
+      "v": 770.66961761796,
+      "length": 6.484906457939789,
+      "pa": 16.60245024554012,
+      "r_out": 0.04104954968132986,
+      "q_ratio": 1.0
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相全混 nu=-1,1 y=0.306247,0.008714 x=0.345783 pt=82.866409 fa=115.539539 kf=0.00254 kr=0.000118 basis=进度",
+    "expected": {
+      "v": 973.2532688953657,
+      "pa": 16.60245024554012,
+      "r_out": 0.04104954968132986,
+      "q_ratio": 1.0
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相平推 nu=-2,1 y=0.341283,0.004812 x=0.310286 pt=139.094007 fa=22.481757 kf=0.005029 kr=8.6e-05 basis=消耗 d=0.133236",
+    "expected": {
+      "v": 0.8404369219396054,
+      "length": 0.06027983715675517,
+      "pa": 34.571493214879176,
+      "r_out": 6.009871617445608,
+      "q_ratio": 0.947052331531
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相全混 nu=-2,1 y=0.341283,0.004812 x=0.310286 pt=139.094007 fa=22.481757 kf=0.005029 kr=8.6e-05 basis=消耗",
+    "expected": {
+      "v": 1.1607193791382406,
+      "pa": 34.571493214879176,
+      "r_out": 6.009871617445608,
+      "q_ratio": 0.947052331531
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相平推 nu=-1,2 y=0.436174,0.001284 x=0.191613 pt=106.018564 fa=18.360541 kf=0.011232 kr=3.6e-05 basis=进度 d=0.244743",
+    "expected": {
+      "v": 7.914734755428663,
+      "length": 0.16823870829218412,
+      "pa": 34.49859363977957,
+      "r_out": 0.3777108076697469,
+      "q_ratio": 1.0835766086620002
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相全混 nu=-1,2 y=0.436174,0.001284 x=0.191613 pt=106.018564 fa=18.360541 kf=0.011232 kr=3.6e-05 basis=进度",
+    "expected": {
+      "v": 9.314317385667932,
+      "pa": 34.49859363977957,
+      "r_out": 0.3777108076697469,
+      "q_ratio": 1.0835766086620002
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相平推 nu=-1,-1,1 y=0.470754,0.187423,0.004312 x=0.334046 pt=125.707444 fa=156.156272 kf=0.007341 kr=5e-05 basis=消耗 d=0.300299",
+    "expected": {
+      "v": 11.475258830512152,
+      "length": 0.16201858566874333,
+      "pa": 46.76299134219901,
+      "r_out": 1.5436573616153084,
+      "q_ratio": 0.842746509316
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相全混 nu=-1,-1,1 y=0.470754,0.187423,0.004312 x=0.334046 pt=125.707444 fa=156.156272 kf=0.007341 kr=5e-05 basis=消耗",
+    "expected": {
+      "v": 33.792070270003045,
+      "pa": 46.76299134219901,
+      "r_out": 1.5436573616153084,
+      "q_ratio": 0.842746509316
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相平推 nu=-1,1 y=0.463819,0.009245 x=0.216496 pt=78.879413 fa=61.093325 kf=0.011252 kr=0.000125 basis=进度 d=0.219098",
+    "expected": {
+      "v": 36.270528349847964,
+      "length": 0.962026807728443,
+      "pa": 28.665097497118353,
+      "r_out": 0.3214584378957865,
+      "q_ratio": 1.0
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "气相可逆分压式",
+    "cmd": "气相全混 nu=-1,1 y=0.463819,0.009245 x=0.216496 pt=78.879413 fa=61.093325 kf=0.011252 kr=0.000125 basis=进度",
+    "expected": {
+      "v": 41.14516506637129,
+      "pa": 28.665097497118353,
+      "r_out": 0.3214584378957865,
+      "q_ratio": 1.0
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "课件 3.1 可逆管式原题",
+    "cmd": "气相平推 nu=-2,1 y=0.6666666666666666,0 x=0.4 pt=100 fa=111.1111111111111 kf=0.0001933333333333333 kr=0.01522309711286089 d=.1",
+    "expected": {
+      "v": 102.22273995724079,
+      "length": 13.015403488473819,
+      "r_out": 0.17763282548261344
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "课件 3.1 可逆管式原题",
+    "cmd": "气相平推 nu=-2,1 y=0.6666666666666666,0 x=0.5 pt=100 fa=111.1111111111111 kf=0.0001933333333333333 kr=0.01522309711286089 d=.1",
+    "expected": {
+      "v": 333.947948812513,
+      "length": 42.51957343112854,
+      "r_out": 0.004871391076115477
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "可逆临近平衡",
+    "cmd": "气相平推 nu=-1,1 y=.5,0 x=0.799999 c0=1 q=2 kf=.4 kr=.1",
+    "expected": {
+      "tau": 27.18473401324262,
+      "v": 54.36946802648524
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=pfr n=1,0,2 k=0.186695,1.984215,1.557994 target=1 c0=0.584835 x=0 q=5.648817",
+    "expected": {
+      "x": 0,
+      "s_inst": 0.041574234900357845,
+      "product": 0.0,
+      "yield_p": 0.0,
+      "tau": 0.0,
+      "v": 0.0
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=cstr n=1,0,2 k=0.186695,1.984215,1.557994 target=1 c0=0.584835 x=0 q=5.648817",
+    "expected": {
+      "x": 0,
+      "s_inst": 0.041574234900357845,
+      "product": 0.0,
+      "yield_p": 0.0,
+      "tau": 0.0,
+      "v": 0.0
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=batch n=1,0,2 k=0.186695,1.984215,1.557994 target=1 c0=0.584835 x=0",
+    "expected": {
+      "x": 0,
+      "s_inst": 0.041574234900357845,
+      "product": 0.0,
+      "yield_p": 0.0,
+      "t": 0.0
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=pfr n=2,0.5 k=0.543579,1.618295 target=2 c0=3.582172 x=0.72994 q=3.971998",
+    "expected": {
+      "x": 0.72994,
+      "s_inst": 0.7578019070311881,
+      "product": 1.2737576733883187,
+      "yield_p": 0.35558249949704224,
+      "selectivity": 0.4871393532304603,
+      "tau": 0.5746271273761983,
+      "v": 2.282417800684005
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=cstr n=2,0.5 k=0.543579,1.618295 target=2 c0=3.582172 x=0.72994 q=3.971998",
+    "expected": {
+      "x": 0.72994,
+      "s_inst": 0.7578019070311881,
+      "product": 1.9814781696206447,
+      "yield_p": 0.5531499240183455,
+      "selectivity": 0.7578019070311881,
+      "tau": 1.2448821809507402,
+      "v": 4.944669532971979
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=batch n=2,0.5 k=0.543579,1.618295 target=2 c0=3.582172 x=0.72994",
+    "expected": {
+      "x": 0.72994,
+      "s_inst": 0.7578019070311881,
+      "product": 1.2737576733883187,
+      "yield_p": 0.35558249949704224,
+      "selectivity": 0.4871393532304603,
+      "t": 0.5746271273761983
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=pfr n=0.75,1.5,1.5,1 k=0.230393,0.819129,0.919154,1.076574 target=3 c0=1.365732 x=0.51033 q=5.333982",
+    "expected": {
+      "x": 0.51033,
+      "s_inst": 0.2730465144565941,
+      "product": 0.21011993893091668,
+      "yield_p": 0.15385151620590035,
+      "selectivity": 0.30147456784022175,
+      "tau": 0.2372626775888701,
+      "v": 1.2655548515308364
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=cstr n=0.75,1.5,1.5,1 k=0.230393,0.819129,0.919154,1.076574 target=3 c0=1.365732 x=0.51033 q=5.333982",
+    "expected": {
+      "x": 0.51033,
+      "s_inst": 0.2730465144565941,
+      "product": 0.1903063245232879,
+      "yield_p": 0.13934382772263365,
+      "selectivity": 0.2730465144565941,
+      "tau": 0.3785833116602554,
+      "v": 2.019356569896192
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=batch n=0.75,1.5,1.5,1 k=0.230393,0.819129,0.919154,1.076574 target=3 c0=1.365732 x=0.51033",
+    "expected": {
+      "x": 0.51033,
+      "s_inst": 0.2730465144565941,
+      "product": 0.21011993893091668,
+      "yield_p": 0.15385151620590035,
+      "selectivity": 0.30147456784022175,
+      "t": 0.2372626775888701
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=pfr n=1,0,2 k=0.625544,0.998918,0.325354 target=1 c0=3.135518 x=0.579432 q=6.780512",
+    "expected": {
+      "x": 0.579432,
+      "s_inst": 0.3452056653341184,
+      "product": 0.6229148405822871,
+      "yield_p": 0.19866409332757368,
+      "selectivity": 0.34286006524937124,
+      "tau": 0.477696031190059,
+      "v": 3.239023671836569
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=cstr n=1,0,2 k=0.625544,0.998918,0.325354 target=1 c0=3.135518 x=0.579432 q=6.780512",
+    "expected": {
+      "x": 0.579432,
+      "s_inst": 0.3452056653341184,
+      "product": 0.6271763724751815,
+      "yield_p": 0.20002320907587887,
+      "selectivity": 0.3452056653341184,
+      "tau": 0.7603022970068342,
+      "v": 5.155238848482403
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=batch n=1,0,2 k=0.625544,0.998918,0.325354 target=1 c0=3.135518 x=0.579432",
+    "expected": {
+      "x": 0.579432,
+      "s_inst": 0.3452056653341184,
+      "product": 0.6229148405822871,
+      "yield_p": 0.19866409332757368,
+      "selectivity": 0.34286006524937124,
+      "t": 0.477696031190059
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=pfr n=2,0.5 k=1.35981,1.639811 target=1 c0=1.448472 x=0.285526 q=16.602205",
+    "expected": {
+      "x": 0.285526,
+      "s_inst": 0.4661057607640304,
+      "product": 0.22019213559103418,
+      "yield_p": 0.15201683953230313,
+      "selectivity": 0.5324097964189011,
+      "tau": 0.10660176548281322,
+      "v": 1.7698243639075892
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=cstr n=2,0.5 k=1.35981,1.639811 target=1 c0=1.448472 x=0.285526 q=16.602205",
+    "expected": {
+      "x": 0.285526,
+      "s_inst": 0.4661057607640304,
+      "product": 0.19277035014052185,
+      "yield_p": 0.13308531344791052,
+      "selectivity": 0.4661057607640304,
+      "tau": 0.13236371207906053,
+      "v": 2.1975294824975395
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=batch n=2,0.5 k=1.35981,1.639811 target=1 c0=1.448472 x=0.285526",
+    "expected": {
+      "x": 0.285526,
+      "s_inst": 0.4661057607640304,
+      "product": 0.22019213559103418,
+      "yield_p": 0.15201683953230313,
+      "selectivity": 0.5324097964189011,
+      "t": 0.10660176548281322
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=pfr n=0.75,1.5,1.5,1 k=1.236207,2.007197,1.741836,1.408251 target=2 c0=1.231157 x=0.433157 q=17.047938",
+    "expected": {
+      "x": 0.433157,
+      "s_inst": 0.28455446103626897,
+      "product": 0.1652456993223804,
+      "yield_p": 0.13421984306012993,
+      "selectivity": 0.3098641902592592,
+      "tau": 0.09037549247920905,
+      "v": 1.540715792505022
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=cstr n=0.75,1.5,1.5,1 k=1.236207,2.007197,1.741836,1.408251 target=2 c0=1.231157 x=0.433157 q=17.047938",
+    "expected": {
+      "x": 0.433157,
+      "s_inst": 0.28455446103626897,
+      "product": 0.1517484187827549,
+      "yield_p": 0.12325675667908716,
+      "selectivity": 0.28455446103626897,
+      "tau": 0.1296790545002978,
+      "v": 2.2107604810196975
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=batch n=0.75,1.5,1.5,1 k=1.236207,2.007197,1.741836,1.408251 target=2 c0=1.231157 x=0.433157",
+    "expected": {
+      "x": 0.433157,
+      "s_inst": 0.28455446103626897,
+      "product": 0.1652456993223804,
+      "yield_p": 0.13421984306012993,
+      "selectivity": 0.3098641902592592,
+      "t": 0.09037549247920905
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=pfr n=1,0,2 k=0.24534,2.103394,2.220119 target=1 c0=0.944073 x=0.497102 q=11.241424",
+    "expected": {
+      "x": 0.497102,
+      "s_inst": 0.04281890775288302,
+      "product": 0.023590083691585564,
+      "yield_p": 0.024987563135038884,
+      "selectivity": 0.050266470734454664,
+      "tau": 0.13907563075039114,
+      "v": 1.563408133332585
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=cstr n=1,0,2 k=0.24534,2.103394,2.220119 target=1 c0=0.944073 x=0.497102 q=11.241424",
+    "expected": {
+      "x": 0.497102,
+      "s_inst": 0.04281890775288302,
+      "product": 0.020094938091216104,
+      "yield_p": 0.02128536468177366,
+      "selectivity": 0.04281890775288302,
+      "tau": 0.17251736887490732,
+      "v": 1.9393408908872363
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=batch n=1,0,2 k=0.24534,2.103394,2.220119 target=1 c0=0.944073 x=0.497102",
+    "expected": {
+      "x": 0.497102,
+      "s_inst": 0.04281890775288302,
+      "product": 0.023590083691585564,
+      "yield_p": 0.024987563135038884,
+      "selectivity": 0.050266470734454664,
+      "t": 0.13907563075039114
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=pfr n=2,0.5 k=1.821083,1.4487 target=2 c0=0.826876 x=0.885202 q=2.824738",
+    "expected": {
+      "x": 0.885202,
+      "s_inst": 0.9645404052228493,
+      "product": 0.531806170296764,
+      "yield_p": 0.643151053237443,
+      "selectivity": 0.7265585179850962,
+      "tau": 0.6353622528332147,
+      "v": 1.7947318993435892
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=cstr n=2,0.5 k=1.821083,1.4487 target=2 c0=0.826876 x=0.885202 q=2.824738",
+    "expected": {
+      "x": 0.885202,
+      "s_inst": 0.9645404052228493,
+      "product": 0.7059975573895543,
+      "yield_p": 0.8538130957840767,
+      "selectivity": 0.9645404052228495,
+      "tau": 1.5817483279372944,
+      "v": 4.468024608360937
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=batch n=2,0.5 k=1.821083,1.4487 target=2 c0=0.826876 x=0.885202",
+    "expected": {
+      "x": 0.885202,
+      "s_inst": 0.9645404052228493,
+      "product": 0.531806170296764,
+      "yield_p": 0.643151053237443,
+      "selectivity": 0.7265585179850962,
+      "t": 0.6353622528332147
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=pfr n=0.75,1.5,1.5,1 k=0.378863,0.396798,2.102937,1.201883 target=1 c0=2.096862 x=0.140379 q=5.472895",
+    "expected": {
+      "x": 0.140379,
+      "s_inst": 0.06693510645027353,
+      "product": 0.01884194619343188,
+      "yield_p": 0.008985782656861483,
+      "selectivity": 0.06401087525100964,
+      "tau": 0.030204685088886105,
+      "v": 0.16530706999953934
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=cstr n=0.75,1.5,1.5,1 k=0.378863,0.396798,2.102937,1.201883 target=1 c0=2.096862 x=0.140379 q=5.472895",
+    "expected": {
+      "x": 0.140379,
+      "s_inst": 0.06693510645027353,
+      "product": 0.019702709410582487,
+      "yield_p": 0.00939628330838295,
+      "selectivity": 0.06693510645027353,
+      "tau": 0.033429979391220846,
+      "v": 0.1829587670603156
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=batch n=0.75,1.5,1.5,1 k=0.378863,0.396798,2.102937,1.201883 target=1 c0=2.096862 x=0.140379",
+    "expected": {
+      "x": 0.140379,
+      "s_inst": 0.06693510645027353,
+      "product": 0.01884194619343188,
+      "yield_p": 0.008985782656861483,
+      "selectivity": 0.06401087525100964,
+      "t": 0.030204685088886105
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=pfr n=1,0,2 k=1.571941,1.973067,0.812005 target=1 c0=2.775927 x=0.311919 q=8.61433",
+    "expected": {
+      "x": 0.311919,
+      "s_inst": 0.3782425920933261,
+      "product": 0.31481164893579766,
+      "yield_p": 0.11340775493584582,
+      "selectivity": 0.36358078519053283,
+      "tau": 0.08670633639871386,
+      "v": 0.7469169948295329
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=cstr n=1,0,2 k=1.571941,1.973067,0.812005 target=1 c0=2.775927 x=0.311919 q=8.61433",
+    "expected": {
+      "x": 0.311919,
+      "s_inst": 0.3782425920933261,
+      "product": 0.32750678519011805,
+      "yield_p": 0.11798105108315819,
+      "selectivity": 0.3782425920933261,
+      "tau": 0.1090778209826109,
+      "v": 0.9396323456251346
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "多支路目标产物",
+    "cmd": "平行反应 model=batch n=1,0,2 k=1.571941,1.973067,0.812005 target=1 c0=2.775927 x=0.311919",
+    "expected": {
+      "x": 0.311919,
+      "s_inst": 0.3782425920933261,
+      "product": 0.31481164893579766,
+      "yield_p": 0.11340775493584582,
+      "selectivity": 0.36358078519053283,
+      "t": 0.08670633639871386
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "老师 T03-10 零级极限",
+    "cmd": "平行反应 model=pfr n=1,0,2 k=2,1,1 target=2 c0=1 x=1",
+    "expected": {
+      "tau": 0.5,
+      "product": 0.5,
+      "yield_p": 0.5,
+      "selectivity": 0.5
+    },
+    "tol": 1e-09,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "老师 T03-10 零级极限",
+    "cmd": "平行反应 model=cstr n=1,0,2 k=2,1,1 target=2 c0=1 x=1",
+    "expected": {
+      "tau": 1,
+      "product": 1,
+      "yield_p": 1,
+      "selectivity": 1
+    },
+    "tol": 1e-09,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=batch k1=0.260784 k2=0.260784 c0=4.003237 t=2.858639",
+    "expected": {
+      "x": 0.5254969878852409,
+      "cp": 1.4160889453544205,
+      "cs": 0.6876000399363277,
+      "yield_p": 0.3537359755004314,
+      "ca": 1.8995480147092518,
+      "t": 2.858639,
+      "selectivity": 0.6731455815264938
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=batch k1=0.260784 k2=0.260784 c0=4.003237 peak=1",
+    "expected": {
+      "x": 0.6321205496997859,
+      "cp": 1.4727085904366377,
+      "cs": 1.0578197825818845,
+      "yield_p": 0.36787944117139143,
+      "ca": 1.4727086269814784,
+      "t": 3.8345909840537065,
+      "selectivity": 0.5819767152738652
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=cstr k1=1.248999 k2=1.2489990001249 c0=3.54816 t=0.499456",
+    "expected": {
+      "x": 0.3841682128755718,
+      "cp": 0.8394343269281451,
+      "cs": 0.5236559592684438,
+      "yield_p": 0.23658299708247235,
+      "ca": 2.1850697138034114,
+      "tau": 0.499456,
+      "selectivity": 0.6158317871007698
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=cstr k1=1.248999 k2=1.2489990001249 c0=3.54816 peak=1",
+    "expected": {
+      "x": 0.499999997411674,
+      "cp": 0.8870399999556481,
+      "cs": 0.8870399908605573,
+      "yield_p": 0.2499999999875,
+      "ca": 1.774080009183795,
+      "tau": 0.8006411451463902,
+      "selectivity": 0.500000002563326
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=pfr k1=0.495245 k2=2.119146 c0=1.608369 t=0",
+    "expected": {
+      "x": 0.0,
+      "cp": 0.0,
+      "cs": 0.0,
+      "yield_p": 0.0,
+      "ca": 1.608369,
+      "tau": 0
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=pfr k1=0.495245 k2=2.119146 c0=1.608369 peak=1",
+    "expected": {
+      "x": 0.3581131430850393,
+      "cp": 0.24127004006708508,
+      "cs": 0.3347080377634564,
+      "yield_p": 0.150009133517921,
+      "ca": 1.0323909221694585,
+      "tau": 0.8951998024379821,
+      "selectivity": 0.41888753991444294
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=batch k1=0.396659 k2=2.137994 c0=1.638109 t=1.343831",
+    "expected": {
+      "x": 0.4131832336614023,
+      "cp": 0.1978764311878495,
+      "cs": 0.4789627425219966,
+      "yield_p": 0.12079564375011034,
+      "ca": 0.961269826290154,
+      "t": 1.343831,
+      "selectivity": 0.2923536917983962
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=batch k1=0.396659 k2=2.137994 c0=1.638109 peak=1",
+    "expected": {
+      "x": 0.3186799443948968,
+      "cp": 0.20706409753402705,
+      "cs": 0.31496838749875294,
+      "yield_p": 0.1264043464348386,
+      "ca": 1.11607651496722,
+      "t": 0.9673878681083254,
+      "selectivity": 0.3966498320904778
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=cstr k1=1.744334 k2=0.204298 c0=2.028206 t=4.452589",
+    "expected": {
+      "x": 0.8859333247663342,
+      "cp": 0.9409318746028473,
+      "cs": 0.8559234102881803,
+      "yield_p": 0.4639232280167041,
+      "ca": 0.23135071510897223,
+      "tau": 4.452589,
+      "selectivity": 0.5236547887382658
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=cstr k1=1.744334 k2=0.204298 c0=2.028206 peak=1",
+    "expected": {
+      "x": 0.7450291605158513,
+      "cp": 1.1257931712056302,
+      "cs": 0.3852794423275826,
+      "yield_p": 0.5550684551794197,
+      "ca": 0.5171333864667872,
+      "tau": 1.6751477237611159,
+      "selectivity": 0.7450291674423796
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=pfr k1=2.090223 k2=1.769915 c0=1.388271 t=0.941808",
+    "expected": {
+      "x": 0.8603461954062508,
+      "cp": 0.44548599717487575,
+      "cs": 0.7489076758679556,
+      "yield_p": 0.3208926766999208,
+      "ca": 0.1938773269571688,
+      "tau": 0.941808,
+      "selectivity": 0.37298087492372417
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=pfr k1=2.090223 k2=1.769915 c0=1.388271 peak=1",
+    "expected": {
+      "x": 0.6622584363220705,
+      "cp": 0.5537311715673193,
+      "cs": 0.3656630100839578,
+      "yield_p": 0.3988638900958958,
+      "ca": 0.46887681834872297,
+      "tau": 0.519310274770418,
+      "selectivity": 0.6022783074097673
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=batch k1=1.508579 k2=0.5030559999999999 c0=0.764889 t=4.705127",
+    "expected": {
+      "x": 0.9991732893340104,
+      "cp": 0.10665432054566812,
+      "cs": 0.6576023375597337,
+      "yield_p": 0.13943764460682284,
+      "ca": 0.0006323418945981163,
+      "t": 4.705127,
+      "selectivity": 0.13955301457244088
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=batch k1=1.508579 k2=0.5030559999999999 c0=0.764889 peak=1",
+    "expected": {
+      "x": 0.8074990957296778,
+      "cp": 0.44155302279437153,
+      "cs": 0.176094153039206,
+      "yield_p": 0.5772772556467298,
+      "ca": 0.14724182416642248,
+      "t": 1.0921896882812137,
+      "selectivity": 0.714895234805293
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=cstr k1=1.123505 k2=0.898074 c0=3.061062 t=2.765086",
+    "expected": {
+      "x": 0.7564888386551334,
+      "cp": 0.664798108462402,
+      "cs": 1.6508611289689583,
+      "yield_p": 0.21717890995425831,
+      "ca": 0.7454027625686399,
+      "tau": 2.765086,
+      "selectivity": 0.28708805584012775
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=cstr k1=1.123505 k2=0.898074 c0=3.061062 peak=1",
+    "expected": {
+      "x": 0.5279652914976609,
+      "cp": 0.853262924124723,
+      "cs": 0.76287156699769,
+      "yield_p": 0.2787473511234738,
+      "ca": 1.4449275088775873,
+      "tau": 0.9955347638326951,
+      "selectivity": 0.5279652954700125
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=pfr k1=0.451537 k2=2.270209 c0=0.856417 t=2.92219",
+    "expected": {
+      "x": 0.732724924614351,
+      "cp": 0.05655106989251341,
+      "cs": 0.5709670118709352,
+      "yield_p": 0.06603216644755232,
+      "ca": 0.2288989182365514,
+      "tau": 2.92219,
+      "selectivity": 0.09011863010161211
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "一级连串产物与峰值",
+    "cmd": "连串反应 model=pfr k1=0.451537 k2=2.270209 c0=0.856417 peak=1",
+    "expected": {
+      "x": 0.3303245893787844,
+      "cp": 0.11407149416523757,
+      "cs": 0.1688240996967728,
+      "yield_p": 0.13319620484558056,
+      "ca": 0.5735214061379896,
+      "tau": 0.8879939977145179,
+      "selectivity": 0.4032282461807407
+    },
+    "tol": 3e-06,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "手册一级连串原题",
+    "cmd": "连串反应 model=batch k1=.2 k2=1 c0=1 peak=1",
+    "expected": {
+      "x": 0.331259695023578,
+      "t": 2.0117973905426254,
+      "yield_p": 0.1337480609952844,
+      "s_inst": 0
+    },
+    "tol": 2e-07,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相平推 nu=-2,-1,4 y=.60,.1,0 x=.41 c0=1 q=2 k=.4 n=1",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "超出"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相平推 nu=-1,1 y=.5,0 x=.8 c0=1 q=2 kf=.4 kr=.1",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "平衡"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相全混 nu=-1,1 y=.5,0 x=.83 c0=1 q=2 kf=.4 kr=.1",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "平衡"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相平推 nu=-1,1 y=.4,.6 x=.2 c0=1 q=2 kf=.4 kr=.5",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "平衡"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相全混 nu=-1,1 y=.5,0 x=.3 c0=1 q=2 k=.4 n=1 pt=100 fa=2",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "基准"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相全混 nu=-1,1 y=.5,0 x=.3 c0=1 q=2 k=.4 n=1 basis=产物",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "基准"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相平推 nu=-1,1 y=.5,0 x=.3 pt=100 fa=2 kf=.4",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "速率"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相全混 nu=-1,1 y=.5,0 x=.3 pt=100 fa=2 k=.4 n=1 d=.1",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "内径"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相平推 nu=-1,1 y=.5,0 x=.3 pt=100 fa=2 k=.4 n=1 d=0",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "内径"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相平推 nu=-1,1 y=.5,0 x=.3 c0=-1 q=2 k=.4 n=1",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "正"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相全混 nu=-1,1 y=.8,.4 x=.3 c0=1 q=2 k=.4 n=1",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "摩尔分数"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "气相全混 nu=-1,1 y=.5,0 x=1 c0=1 q=2 k=.4 n=1",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "耗尽"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "平行反应 model=pfr n=1,2 k=1,0 target=1 c0=1 x=.8",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "正"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "平行反应 model=pfr n=1,2 k=1,3 target=1.5 c0=1 x=.8",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "支路"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "平行反应 model=pfr n=1,2 k=1,3 target=2 c0=1 x=1",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "耗尽"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "平行反应 model=batch n=1,2 k=1,3 target=2 c0=1 x=.8 q=4",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "流量"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "连串反应 model=batch k1=.3 k2=.4 c0=1 t=3 peak=1",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "一个"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "连串反应 model=cstr k1=.3 k2=0 c0=1 peak=1",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "正"
+  },
+  {
+    "suite": "复合与气相反应",
+    "group": "设定或边界拦截",
+    "cmd": "连串反应 model=pfr k1=.3 k2=.4 c0=1 peak=2",
+    "expected": null,
+    "tol": 2e-07,
+    "invalid": true,
+    "error": "peak"
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,3 y=0.6,0 x=0 tr=0.737042 pr=0.935761",
+    "expected": {
+      "q_ratio": 0.7876391514499962,
+      "ratio": 1.2696169282076193,
+      "ft_ratio": 1.0
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,1 y=0.8,0.05 x=0.116117 tr=1.0 pr=1.0",
+    "expected": {
+      "q_ratio": 0.9535532000000001,
+      "ratio": 0.9269362212826718,
+      "ft_ratio": 0.9535532000000001
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,-1,4 y=0.51,0.13,0 x=0.477845 tr=1.244544 pr=0.988124",
+    "expected": {
+      "q_ratio": 1.4129727418404976,
+      "ratio": 0.36954357613428257,
+      "ft_ratio": 1.121850475
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-1,1 y=0.38,0.2 x=0.096126 tr=1.06443 pr=0.915526",
+    "expected": {
+      "q_ratio": 1.1626431144500537,
+      "ratio": 0.777430312678147,
+      "ft_ratio": 1.0
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,3 y=0.6,0 x=0.410766 tr=1.294167 pr=0.826544",
+    "expected": {
+      "q_ratio": 1.7587048488363597,
+      "ratio": 0.33503859410512477,
+      "ft_ratio": 1.1232298
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,1 y=0.8,0.05 x=0.276745 tr=1.284675 pr=1.082767",
+    "expected": {
+      "q_ratio": 1.055133788571318,
+      "ratio": 0.6854628368780687,
+      "ft_ratio": 0.8893020000000001
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,-1,4 y=0.51,0.13,0 x=0.33222 tr=0.770223 pr=1.013095",
+    "expected": {
+      "q_ratio": 0.8246741802992807,
+      "ratio": 0.8097501000427314,
+      "ft_ratio": 1.0847161
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-1,1 y=0.38,0.2 x=0.335295 tr=0.701212 pr=1.206219",
+    "expected": {
+      "q_ratio": 0.5813305875632866,
+      "ratio": 1.1434199648537102,
+      "ft_ratio": 1.0
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,3 y=0.6,0 x=0.388079 tr=1.120605 pr=0.918298",
+    "expected": {
+      "q_ratio": 1.3623790755707843,
+      "ratio": 0.44915619372943516,
+      "ft_ratio": 1.1164237
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,1 y=0.8,0.05 x=0.143408 tr=1.169474 pr=0.991524",
+    "expected": {
+      "q_ratio": 1.1118129556553344,
+      "ratio": 0.77044613992207,
+      "ft_ratio": 0.9426367999999999
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,-1,4 y=0.51,0.13,0 x=0.137938 tr=1.156923 pr=1.083656",
+    "expected": {
+      "q_ratio": 1.1051632892886394,
+      "ratio": 0.7800313386765529,
+      "ft_ratio": 1.0351741900000002
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-1,1 y=0.38,0.2 x=0.298097 tr=0.957062 pr=0.752271",
+    "expected": {
+      "q_ratio": 1.272230353157306,
+      "ratio": 0.5517106224184015,
+      "ft_ratio": 1.0
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,3 y=0.6,0 x=0.447117 tr=1.396116 pr=0.624359",
+    "expected": {
+      "q_ratio": 2.5360155924261525,
+      "ratio": 0.21801246082681558,
+      "ft_ratio": 1.1341351
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,1 y=0.8,0.05 x=0.298448 tr=0.859888 pr=0.804729",
+    "expected": {
+      "q_ratio": 0.9409816950431762,
+      "ratio": 0.745553291520522,
+      "ft_ratio": 0.8806208000000001
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,-1,4 y=0.51,0.13,0 x=0.474041 tr=1.192291 pr=1.105563",
+    "expected": {
+      "q_ratio": 1.2088100619977376,
+      "ratio": 0.4351047501464167,
+      "ft_ratio": 1.120880455
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-1,1 y=0.38,0.2 x=0.308801 tr=0.741017 pr=0.893254",
+    "expected": {
+      "q_ratio": 0.8295703125874611,
+      "ratio": 0.8332012241905382,
+      "ft_ratio": 1.0
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,3 y=0.6,0 x=0.265284 tr=1.070446 pr=0.824539",
+    "expected": {
+      "q_ratio": 1.4015560925549915,
+      "ratio": 0.5242144812489355,
+      "ft_ratio": 1.0795852000000001
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,1 y=0.8,0.05 x=0.29134 tr=0.980287 pr=1.003231",
+    "expected": {
+      "q_ratio": 0.8632590840673784,
+      "ratio": 0.820912299771048,
+      "ft_ratio": 0.8834640000000001
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,-1,4 y=0.51,0.13,0 x=0.371308 tr=0.919072 pr=0.748131",
+    "expected": {
+      "q_ratio": 1.3448085836235635,
+      "ratio": 0.467495528847682,
+      "ft_ratio": 1.0946835400000001
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-1,1 y=0.38,0.2 x=0.098601 tr=0.80479 pr=1.233642",
+    "expected": {
+      "q_ratio": 0.6523691638254858,
+      "ratio": 1.381731464304974,
+      "ft_ratio": 1.0
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,3 y=0.6,0 x=0.357949 tr=1.142844 pr=1.07574",
+    "expected": {
+      "q_ratio": 1.176462676935691,
+      "ratio": 0.5457470199329548,
+      "ft_ratio": 1.1073847
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "温压同时变化的气相状态",
+    "cmd": "气相状态 nu=-2,1 y=0.8,0.05 x=0.254736 tr=1.250075 pr=1.223619",
+    "expected": {
+      "q_ratio": 0.9175236392373771,
+      "ratio": 0.8122559115963975,
+      "ft_ratio": 0.8981056000000001
+    },
+    "tol": 3e-08,
+    "invalid": false,
+    "error": ""
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "气相状态边界",
+    "cmd": "气相状态 nu=-2,3 y=.6,0 x=.5 tr=1.2 pr=0",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": "正"
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "气相状态边界",
+    "cmd": "气相状态 nu=-2,3 y=.6,0 x=.5 tr=-1 pr=.8",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": "正"
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "气相状态边界",
+    "cmd": "气相状态 nu=-2,3 y=.6,0 x=.5 tr=1.2",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": "缺少 pr"
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "气相状态边界",
+    "cmd": "气相状态 nu=-2,-1,4 y=.6,.1,0 x=.5 tr=1.2 pr=.8",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": "超出"
+  },
+  {
+    "suite": "变温变压气相状态",
+    "group": "气相状态边界",
+    "cmd": "气相状态 nu=-2,3 y=.6,0 x=-.1 tr=1.2 pr=.8",
+    "expected": null,
+    "tol": 1e-08,
+    "invalid": true,
+    "error": "超出"
+  }
+]

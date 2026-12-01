@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+助手/文字识别环境/
+助手/题图OCR
+*.onnx
+*.gguf
